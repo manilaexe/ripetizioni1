@@ -1,6 +1,6 @@
 # Esercitazioni PHP Avanzato
 
-Raccolta di 6 esercitazioni PHP organizzate a **coppie di file Markdown** (`CONSEGNA.md` con il testo originale integrale + `SOLUZIONE.md` commentata) insieme ai **file sorgente `.php` / `.css`** pronti per essere eseguiti in locale o su Altervista.
+Raccolta di 6 esercitazioni PHP 
 
 ## Indice degli esercizi
 
