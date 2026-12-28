@@ -32,6 +32,3 @@ php -S localhost:8000
 ```
 
 e apri `http://localhost:8000` nel browser (per l'esercizio 1: `http://localhost:8000/Ospedale.php`).
-
-> [!NOTE]
-> Nell'**Esercizio 2**, ricordati di rinominare `cognomestudente.php` con il cognome reale prima di un'eventuale consegna su Moodle/Altervista e aggiornare l'attributo `action` in `index.php`.
