@@ -1,0 +1,13 @@
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Log e archivi locali
+*.log
+*.zip
